@@ -3,10 +3,10 @@
 To run this project follow these given steps:
 
 
-### **Step 1:** Glone this repository
+### **Step 1:** Clone this repository
 
 ```
-git clone git@github.com:GI-AI-Projects/Lane_Violation_and_Recognition_System.git
+git clone https://github.com/Ashutos0h/Lane-Violation.git
 ```
 
 ### **Step 2:** After cloning create a python virtual environment and activate it
@@ -28,7 +28,7 @@ SENDER_EMAIL=your mail id
 SENDER_PASSWORD=your generated password
 ```
 
-### **Step 6:** Run the main.py file
+### **Step 6:** Run the Flask application
 
 ```
 python app.py
